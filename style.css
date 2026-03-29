@@ -1,0 +1,53 @@
+.tela{
+    display: none;
+}
+
+button{
+    background: transparent;
+    padding: 10px;
+    color: green;
+    border: 1px solid black;
+    box-shadow: 1px 1px 1px 1px rgba(0, 255, 0);
+    letter-spacing: 1px;
+    font-size: 14px;
+    text-align: center;
+    cursor: default;
+    font-family: fantasy;
+    transition: 0.3s ease;
+}
+
+button:active{
+    color: red;
+    border: 1px solid red;
+    box-shadow: 1px 1px 1px 1px rgba(255, 0, 0);
+    font-size: 16px;
+}
+
+input{
+    border: none;
+    font-size: 16px;
+    box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0);
+    text-align: left;
+    letter-spacing: 1px;
+    width: 240px;
+    padding: 10px;
+    background: transparent;
+    transition: 0.2s ease;
+}
+
+input:focus{
+    font-size: 18px;
+    box-shadow: 2px 2px 2px 2px rgba(255, 0, 0);
+    border: 0.5px solid red;
+}
+
+.fundo{
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    height: 350px;
+    border: 1px solid black;
+    box-shadow: 1px 1px 0px 0px rgba(0, 0, 0);
+    text-align: center;
+    background: #d3d3d3;
+}
